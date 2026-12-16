@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.11.2] - 2026-12-16
+
+### Changed
+
+- HIC Mouse v0.11.2 fixes two update issues. In trusted local workspaces, Mouse now offers to back up and replace a workspace runtime that differs from the installed bundle. Save staged edits and reload after replacement. In Kiro, choosing Update Now directs you to Mouse inside the editor, with an Extensions search fallback.
+
+
 ## [0.11.1] - 2026-12-15
 
 This release adds two new tools to HIC Mouse, bringing the tool inventory to thirteen. `find_in_folder` searches file contents across entire folder trees in a single call: up to eight directory roots at once, regular-expression patterns screened by an execution-bounded safety gate, paged results with configurable page sizes, byte budgets, sorting, and continuation across pages, optional bounded context lines and compact result modes, and transparent accounting of every skipped entry (symlinks, binary files, invalid UTF-8, oversized or unreadable files) so an agent always knows exactly what a search covered. `get_folder_metadata` reports folder structure and contents: entry listings with counts and kinds, recursive metadata-filtered inventories for project-scale orientation, optional symbolic-link target annotation, optional SHA-256 content digests for integrity verification, and bounded output sized for large trees. Both tools are aware of HIC Mouse's staged editing: they warn when unsaved staged changes exist under a searched folder, so agents never search stale content unknowingly.

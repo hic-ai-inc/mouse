@@ -5,6 +5,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.11.3] - 2026-12-24
+
+### Added
+
+- Added interchangeable folder, folderPath, folderPaths and folders arguments with automatic scalar and array normalization.
+- Added staged context previews for single-file batch edits.
+- Added file sizes and modification timestamps to folder metadata entries.
+
+### Fixed
+
+- Fixed folder search pagination, continuation indicators, match counts and coverage reporting.
+- Fixed handling of missing, empty and conflicting folder arguments.
+- Fixed insertion and deletion behavior in empty files and files containing trailing newline characters.
+- Fixed affected-line reporting for character-level ADJUST operations.
+- Fixed batch context positioning following line shifts.
+- Fixed columnar and mixed-operation replacement counts.
+- Fixed batch operation labels and per-operation failure reporting.
+- Fixed truncated viewport ranges and replacement-search line counts.
+
+### Changed
+
+- Updated tool guidance to use project-relative paths.
+- Improved range, coordinate, reading-parameter and staged-edit diagnostics.
+
 ## [0.11.2] - 2026-12-16
 
 ### Changed
